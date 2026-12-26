@@ -15,6 +15,23 @@ chat.com
 *.chat.com
 openai.org
 *.openai.org
+featuregates.org
+*.featuregates.org
+featureassets.org
+*.featureassets.org
+prodregistryv2.org
+*.prodregistryv2.org
+statsigapi.net
+*.statsigapi.net
+statsig.com
+*.statsig.com
+arkoselabs.com
+*.arkoselabs.com
+challenges.cloudflare.com
+openaiapi-site.azureedge.net
+o33249.ingest.sentry.io
+o33249.ingest.us.sentry.io
+rum.browser-intake-datadoghq.com
 # Anthropic / Claude
 anthropic.com
 *.anthropic.com
