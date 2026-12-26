@@ -1,0 +1,35 @@
+# --- Developer Ecosystem & Package Registries (strict, live-verified non-CDN inbound) ---
+# Verified against ip-ranges.atlassian.com (Bitbucket ingress), docs.gitlab.com/user/gitlab_com/,
+# live DNS, and RIPEstat BGP (Canonical AS41231, GNU/FSF AS22989) (2026-12-26).
+# Excludes CloudFront (incl. 13.35.248.0/24, 13.227.180.0/24, 13.227.213.0/24 from Bitbucket),
+# GitLab outbound-only Web/API egress (34.74.90.64/28, 34.74.226.0/24), Cloudflare-fronted
+# gitlab.io (35.185.44.232/32) and 172.65.251.x, Fastly, and Azure Front Door.
+# Note: PyPI, crates.io, RubyGems, Homebrew (Fastly), npm, Maven Central, Packagist (Cloudflare),
+# Docker Hub (shared AWS EC2), NuGet (Azure Front Door), and GitLab web/SSH/Pages (Cloudflare)
+# have no dedicated non-CDN static IPs; use dev/domain.txt for those registries.
+# Atlassian Bitbucket Cloud Ingress (ip-ranges.atlassian.com) IPv4
+13.200.41.128/25
+104.192.136.0/21
+185.166.140.0/22
+# Atlassian Bitbucket Cloud Ingress (ip-ranges.atlassian.com) IPv6
+2401:1d80:3000::/36
+# GitLab.com Container Registry (docs.gitlab.com) IPv4
+35.227.35.254/32
+# Canonical / Ubuntu / Launchpad / Snapcraft (AS41231) IPv4
+85.208.100.0/24
+91.189.88.0/21
+162.213.32.0/22
+185.125.188.0/22
+194.169.254.0/24
+# Canonical / Ubuntu / Launchpad / Snapcraft (AS41231) IPv6
+2001:67c:1560::/48
+2001:67c:1562::/48
+2620:2d:4000::/46
+2620:2d:4006::/47
+2a06:bc80::/47
+2a06:bc80:10::/47
+2a06:bc81::/48
+# GNU / Free Software Foundation (AS22989) IPv4
+209.51.188.0/24
+# GNU / Free Software Foundation (AS22989) IPv6
+2001:470:142::/48

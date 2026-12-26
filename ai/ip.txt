@@ -1,0 +1,18 @@
+# --- AI Providers (strict, non-Chinese only, live-verified non-CDN inbound) ---
+# Verified via live DNS, official Anthropic IP docs, and RIPEstat BGP (2026-12-26).
+# Includes only Anthropic inbound (AS399358: 160.79.104.0/23, 2607:6bc0::/48) and
+# DeepL (AS60550: api.deepl.com / api-free.deepl.com). Excludes Chinese AI providers
+# (incl. overseas regions/brands), outbound-only/unannounced blocks (160.79.106.0/23,
+# 2607:6bc0:11::/48), corporate/unused ASNs, and CDN-fronted providers (OpenAI,
+# xAI, Hugging Face, Mistral, Groq, Perplexity, Cursor use Cloudflare/CloudFront);
+# route those via ai/domain.txt.
+# Anthropic Inbound (AS399358) IPv4
+160.79.104.0/23
+# Anthropic Inbound (AS399358) IPv6
+2607:6bc0::/48
+# DeepL (AS60550) IPv4
+185.37.238.0/24
+194.124.204.0/22
+195.180.152.0/22
+# DeepL (AS60550) IPv6
+2a13:b240::/29

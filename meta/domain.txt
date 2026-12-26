@@ -1,0 +1,57 @@
+# --- Meta Platforms (Facebook, Messenger, Instagram, Threads, WhatsApp, Meta AI, Quest) ---
+# Curated: core Meta consumer and platform domains. Ads/tracking omitted.
+# Facebook & Messenger
+facebook.com
+*.facebook.com
+fb.com
+*.fb.com
+fb.me
+*.fb.me
+fb.gg
+*.fb.gg
+fb.watch
+*.fb.watch
+fbcdn.net
+*.fbcdn.net
+fbsbx.com
+*.fbsbx.com
+facebook.net
+*.facebook.net
+messenger.com
+*.messenger.com
+m.me
+*.m.me
+workplace.com
+*.workplace.com
+# Instagram
+instagram.com
+*.instagram.com
+cdninstagram.com
+*.cdninstagram.com
+ig.me
+*.ig.me
+instagr.am
+*.instagr.am
+# Threads
+threads.net
+*.threads.net
+threads.com
+*.threads.com
+# WhatsApp
+whatsapp.com
+*.whatsapp.com
+whatsapp.net
+*.whatsapp.net
+wa.me
+*.wa.me
+# Meta, Meta AI & Quest / Oculus
+meta.com
+*.meta.com
+meta.ai
+*.meta.ai
+oculus.com
+*.oculus.com
+oculuscdn.com
+*.oculuscdn.com
+facebook-hardware.com
+*.facebook-hardware.com

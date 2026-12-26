@@ -1,0 +1,13 @@
+# --- Amazon (intentionally empty under strict non-CDN & non-AWS-customer rules) ---
+# Verified via live DNS, WHOIS, aws-ip-ranges.json, and RIPEstat BGP (2026-12-26).
+# Amazon has no standalone public consumer/retail/streaming IP ranges:
+# - www.amazon.com, primevideo.com, audible.com, imdb.com, goodreads.com, api.twitch.tv
+#   resolve to CloudFront CDN; m.media-amazon.com resolves to Akamai CDN;
+#   www.twitch.tv / gql.twitch.tv resolve to Fastly CDN.
+# - Apex amazon.*, api.amazon.com, fls-na.amazon.com, device-metrics-us.amazon.com,
+#   and irc-ws.chat.twitch.tv run on shared AWS EC2 pools.
+# - AS7224 hosts corporate offices / Amazon Go store WAN (not public consumer services);
+#   legacy AS16509 blocks include AWS service consoles (e.g. 205.251.242.103 is S3 Console);
+#   Twitch AS46489 announces 0 BGP prefixes.
+# Route Amazon traffic via amazon/domain.txt (do not subscribe to this empty IP list
+# in routers that reject empty lists, e.g. luci-app-smr).
