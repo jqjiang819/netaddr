@@ -2,7 +2,7 @@
 # Curated: core Google domains/country TLDs + Play + common products. Obscure products,
 # ads/tracking, blogspot country TLDs and less-used developer domains omitted.
 # Google Play specific: googleplay.com, play.googleapis.com, play-fe.googleapis.com,
-# play-*.googleusercontent.com, *.xn--ngstr-lra8j.com
+# play-*.googleusercontent.com
 google.com
 *.google.com
 google.co.jp
@@ -110,7 +110,6 @@ play.googleapis.com
 play-fe.googleapis.com
 play-games.googleusercontent.com
 play-lh.googleusercontent.com
-*.xn--ngstr-lra8j.com
 google.com.hk
 *.google.com.hk
 google.co.uk
