@@ -1,0 +1,15 @@
+# --- X (formerly Twitter, intentionally empty under strict non-CDN & user-facing rules) ---
+# Verified via live DNS, HTTPS probe, RIPEstat BGP, RADB/WHOIS, and SPF (2026-12-28).
+# All live user-facing X/Twitter/twimg/Periscope endpoints currently resolve to CDNs or shared cloud:
+# - x.com, api.x.com, t.co, twitter.com, mobile/upload/tweetdeck/caps/syndication/publish/pic/help,
+#   proxsee.pscp.tv, and US *.twimg.com resolve to Cloudflare CDN (172.66.0.227, 162.159.140.229,
+#   104.18.x, 172.64.x).
+# - pbs/abs/video/ton/cdn.syndication.twimg.com, abs-0.twimg.com, and platform.twitter.com resolve
+#   to Fastly CDN (146.75.44.x, 199.232.112.x, and BYOIP 104.244.43.0/24 with BGP origin AS54113).
+# - pscp.tv, periscope.tv, and api.pscp.tv resolve to shared AWS EC2 pools.
+# Direct HTTPS probe to legacy 104.244.42.1 returned no response.
+# Inside AS13414: 64.63.0.0/18 is labeled Mopub (legacy ad network); 192.133.76.0/22 and
+# 103.252.112.0/22 overlap corporate AS35995; 202.160.128.0/22 is registered to Singapore office
+# (8 Marina Boulevard); 199.16.156.0/22 and 199.59.148.0/22 appear in outbound mail SPF / origin infra.
+# Route X traffic via x/domain.txt (do not subscribe to this empty IP list in routers that reject
+# empty lists, e.g. luci-app-smr).
