@@ -1,91 +1,22 @@
-# --- Microsoft First-Party Services (strict, excl. Azure customer pools & CDNs) ---
-# Verified against ServiceTags_Public_20261221.json (AzureFrontDoor.FirstParty),
-# RIPEstat BGP AS8068, and endpoints.office.com (worldwide) (2026-12-26).
-# Excludes Azure customer IaaS/PaaS pools (AzureCloud), corporate backbone (AS3598),
-# LinkedIn (AS14413, frontend on Cloudflare CDN), and multi-tenant/3rd-party CDNs
-# (AzureFrontDoor.Frontend, Cloudflare, Fastly, CloudFront). Note: 2620:1ec:40::/42
-# has 5 AzureFrontDoor.Frontend CDN sub-prefixes carved out. Edge+AS8068 is listed
-# first to avoid binary-split fragmentation from M365 host entries.
-# Microsoft First-Party Edge & Consumer (AzureFrontDoor.FirstParty + AS8068) IPv4
-13.107.3.0/24
-13.107.4.0/22
-13.107.9.0/24
-13.107.12.0/23
-13.107.15.0/24
-13.107.16.0/24
-13.107.18.0/23
-13.107.21.0/24
-13.107.22.0/24
-13.107.37.0/24
-13.107.38.0/23
-13.107.40.0/24
-13.107.42.0/23
-13.107.48.0/22
-13.107.52.0/24
-13.107.54.0/24
-13.107.56.0/24
-13.107.64.0/18
-13.107.128.0/19
-13.107.245.0/24
-13.107.254.0/23
-52.107.220.0/22
-52.113.194.0/23
-52.113.196.0/23
-131.253.3.0/24
-131.253.21.0/24
-131.253.33.0/24
-150.171.24.0/23
-150.171.27.0/24
-150.171.28.0/23
-150.171.30.0/24
-150.171.32.0/19
-150.171.65.0/24
-150.171.66.0/23
-150.171.69.0/24
-150.171.70.0/23
-150.171.72.0/21
-150.171.82.0/23
-150.171.98.0/23
-150.171.100.0/22
-150.171.104.0/22
-150.171.108.0/24
-150.171.116.0/23
-150.171.118.0/24
-202.89.233.96/28
-204.79.197.0/24
-# Microsoft First-Party Edge & Consumer (AzureFrontDoor.FirstParty + AS8068) IPv6
-2603:1061:f::/48
-2603:1061:10::/48
-2603:1061:12::/48
-2603:1061:18::/48
-2603:1061:13e0::/44
-2603:10e1:0:100::/56
-2603:10e1:1::/48
-2620:1ec:4::/46
-2620:1ec:a::/47
-2620:1ec:c::/47
-2620:1ec:12::/47
-2620:1ec:1d::/48
-2620:1ec:21::/48
-2620:1ec:22::/47
-2620:1ec:24::/48
-2620:1ec:26::/63
-2620:1ec:26:2::/64
-2620:1ec:28::/48
-2620:1ec:33::/62
-2620:1ec:34::/48
-2620:1ec:39::/48
-2620:1ec:3e::/47
-2620:1ec:42::/47
-2620:1ec:44::/47
-2620:1ec:8f0::/44
-2620:1ec:900::/44
-2620:1ec:911::/48
-2620:1ec:a92::/48
-2620:1ec:c11::/48
-2a01:111:2003::/48
-2a01:111:202c::/46
+# --- Microsoft 365 Worldwide Endpoints (strict, excl. CDNs & Azure customer pools) ---
+# Verified against official endpoints.office.com/endpoints/worldwide (2026-12-26).
+# Zero overlap with Azure customer PaaS tags (Storage, Sql, AppService, etc.) and
+# multi-tenant/3rd-party CDNs (AzureFrontDoor.Frontend, Cloudflare, Fastly, CloudFront);
+# 5 AzureFrontDoor.Frontend CDN subnets are carved out of 2620:1ec:40::/42 into 9 blocks.
+# Excludes AzureFrontDoor.FirstParty (contains CN 202.89.233.96/28 MMAISNET/AS59067/AS4134),
+# AS8068, AS3598 (corp backbone), and AS14413 (LinkedIn, on Cloudflare CDN). Consumer
+# frontends on Akamai/Cloudflare/Fastly (microsoft.com, bing.com, msn.com, copilot.microsoft.com,
+# VS downloads) must use microsoft/domain.txt.
 # Microsoft 365 Worldwide Endpoints (endpoints.office.com) IPv4
+13.107.6.152/31
+13.107.6.171/32
+13.107.6.192/32
+13.107.9.192/32
+13.107.18.10/31
+13.107.18.15/32
+13.107.128.0/22
+13.107.136.0/22
+13.107.140.6/32
 20.20.32.0/19
 20.190.128.0/18
 20.231.128.0/19
@@ -95,31 +26,18 @@
 40.107.0.0/16
 40.108.128.0/17
 40.126.0.0/18
-52.96.0.0/13
-52.104.0.0/15
-52.106.0.0/16
-52.107.0.0/17
-52.107.128.0/18
-52.107.192.0/20
-52.107.208.0/21
-52.107.216.0/22
-52.107.224.0/19
-52.108.0.0/14
-52.112.0.0/16
-52.113.0.0/17
-52.113.128.0/18
-52.113.192.0/23
-52.113.198.0/23
-52.113.200.0/21
-52.113.208.0/20
-52.113.224.0/19
-52.114.0.0/15
+52.96.0.0/12
+52.112.0.0/14
 52.122.0.0/15
 52.238.78.88/32
 52.244.37.168/32
 104.47.0.0/17
 104.146.128.0/17
+131.253.33.215/32
 132.245.0.0/16
+150.171.32.0/22
+150.171.40.0/22
+204.79.197.215/32
 # Microsoft 365 Worldwide Endpoints (endpoints.office.com) IPv6
 2603:1006::/36
 2603:1006:1400::/40
@@ -146,20 +64,33 @@
 2603:1056:2000::/48
 2603:1057::/48
 2603:1057:2::/48
-2603:1061:1300::/41
-2603:1061:1380::/42
-2603:1061:13c0::/43
-2603:1061:13f0::/44
+2603:1061:1300::/40
 2603:1063::/38
 2603:1063:2000::/38
 2603:1063:6000::/35
+2620:1ec:4::152/127
+2620:1ec:4::192/128
+2620:1ec:6::/48
+2620:1ec:c::10/127
+2620:1ec:c::15/128
+2620:1ec:d::10/127
 2620:1ec:40::/48
+2620:1ec:42::/47
+2620:1ec:44::/47
 2620:1ec:49::/48
 2620:1ec:4a::/47
 2620:1ec:52::/47
 2620:1ec:54::/46
 2620:1ec:58::/45
 2620:1ec:60::/43
+2620:1ec:8f0::/46
+2620:1ec:8f8::/46
+2620:1ec:8fc::6/128
+2620:1ec:900::/46
+2620:1ec:908::/46
+2620:1ec:a92::152/127
+2620:1ec:a92::171/128
+2620:1ec:a92::192/128
 2a01:111:f100:2000::a83e:3019/128
 2a01:111:f100:2002::8975:2d79/128
 2a01:111:f100:2002::8975:2da8/128

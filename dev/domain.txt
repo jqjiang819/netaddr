@@ -1,5 +1,5 @@
-# --- Developer Ecosystem & Package Registries ---
-# Curated: language registries, OS package managers, container registries,
+# --- Developer Ecosystem, GitHub & Package Registries ---
+# Curated: GitHub, language registries, OS package managers, container registries,
 # code hosting/CI, dev tools, docs & standards.
 # JavaScript / TypeScript
 npmjs.org
@@ -210,6 +210,47 @@ grafana.com
 *.grafana.com
 ansible.com
 *.ansible.com
+# GitHub
+github.com
+*.github.com
+githubusercontent.com
+*.githubusercontent.com
+github.io
+*.github.io
+githubassets.com
+*.githubassets.com
+github.dev
+*.github.dev
+github.blog
+*.github.blog
+github.net
+*.github.net
+githubapp.com
+*.githubapp.com
+githubcopilot.com
+*.githubcopilot.com
+githubstatus.com
+*.githubstatus.com
+githubcommunity.com
+*.githubcommunity.com
+githubuniverse.com
+*.githubuniverse.com
+githubnext.com
+*.githubnext.com
+git.io
+*.git.io
+dependabot.com
+*.dependabot.com
+octocaptcha.com
+*.octocaptcha.com
+myoctocat.com
+*.myoctocat.com
+mavenregistryv2prod.blob.core.windows.net
+npmregistryv2prod.blob.core.windows.net
+nugetregistryv2prod.blob.core.windows.net
+rubygemsregistryv2prod.blob.core.windows.net
+default.exp-tas.com
+production-copilot-host.webpubsub.azure.com
 # Code Hosting, CI/CD & Dev Tools
 gitlab.com
 *.gitlab.com

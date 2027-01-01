@@ -1,0 +1,16 @@
+# --- Social Platforms (X / Twitter, Reddit — intentionally empty under strict non-CDN rules) ---
+# X / Twitter (verified 2026-12-28 via live DNS, HTTPS probe, RIPEstat BGP, RADB/WHOIS, SPF):
+# - All live user-facing endpoints resolve to Cloudflare CDN (172.66.0.227, 162.159.140.229,
+#   104.18.x, 172.64.x), Fastly CDN (146.75.44.x, 199.232.112.x, BYOIP 104.244.43.0/24 on AS54113),
+#   or shared AWS EC2 (pscp.tv / periscope.tv). Direct HTTPS probe to legacy 104.244.42.1 failed.
+# - AS13414 has 0 live public A/AAAA records and mixes legacy Mopub ads, corporate AS35995 overlap,
+#   Singapore office (202.160.128.0/22), and outbound mail SPF / origin infrastructure.
+# Reddit (verified 2027-01-01 via live DNS and registry/ASN lookup):
+# - Operates no standalone BGP ASN. All core live user-facing endpoints (reddit.com, www/old/sh/
+#   oauth/gql/chat.reddit.com, redd.it, i/v/preview/packaged-media.redd.it, redditstatic.com,
+#   redditmedia.com, matrix.redditspace.com, i.reddituploads.com, reddithelp.com, redditblog.com)
+#   resolve to Fastly CDN (AS54113: 151.101.{1,65,129,193}.140 / 2a04:4e42::396);
+#   emoji.redditmedia.com uses Cloudflare CDN, support.reddithelp.com uses Zendesk,
+#   redditstatus.com / reddit.tv use shared AWS EC2, and reddit.app.link uses CloudFront.
+# Route X and Reddit traffic via social/domain.txt (do not subscribe to this empty IP list
+# in routers that reject empty lists, e.g. luci-app-smr).

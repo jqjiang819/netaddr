@@ -1,4 +1,4 @@
-# --- Microsoft First-Party Services (excl. GitHub, which is in github/) ---
+# --- Microsoft First-Party Services (excl. GitHub, which is in dev/) ---
 # Curated: core Microsoft consumer, M365, identity, Bing/MSN, Xbox/Minecraft,
 # first-party Azure/dev portals, and LinkedIn. Ads/tracking and Azure customer
 # hosting domains (e.g. *.windows.net, *.azurewebsites.net, *.azureedge.net) omitted.

@@ -1,0 +1,49 @@
+# --- Social Platforms (X / Twitter, Reddit) ---
+# Curated: user-facing web, API, media, and chat/live-video domains for X and Reddit.
+# Ads/tracking and corporate-only sites (e.g. twitterinc.com, redditinc.com) omitted;
+# Meta platforms are in meta/, and standalone xAI/Grok domains (x.ai, grok.com) are in ai/.
+# X (formerly Twitter)
+x.com
+*.x.com
+twitter.com
+*.twitter.com
+t.co
+*.t.co
+twttr.com
+*.twttr.com
+twttr.net
+*.twttr.net
+tweetdeck.com
+*.tweetdeck.com
+twitterstat.us
+*.twitterstat.us
+twimg.com
+*.twimg.com
+twimg.org
+*.twimg.org
+cms-twdigitalassets.com
+*.cms-twdigitalassets.com
+pscp.tv
+*.pscp.tv
+periscope.tv
+*.periscope.tv
+# Reddit
+reddit.com
+*.reddit.com
+redd.it
+*.redd.it
+redditstatic.com
+*.redditstatic.com
+redditmedia.com
+*.redditmedia.com
+reddituploads.com
+*.reddituploads.com
+redditspace.com
+*.redditspace.com
+reddithelp.com
+*.reddithelp.com
+redditstatus.com
+*.redditstatus.com
+redditblog.com
+*.redditblog.com
+reddit.app.link
