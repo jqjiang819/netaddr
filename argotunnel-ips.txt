@@ -1,0 +1,14 @@
+# Cloudflare Tunnel / Argo Tunnel global endpoint IP prefixes (port 7844 TCP/UDP).
+# One IP or CIDR per line; blank lines and # comments are ignored.
+# Published tunnel endpoint IPs (region1 & region2.v2.argotunnel.com) fall in these
+# dedicated prefixes; other addresses in the same prefixes are not public services,
+# so use CIDRs to keep the list short.
+
+# region1.v2.argotunnel.com IPv4
+198.41.192.0/24
+# region2.v2.argotunnel.com IPv4
+198.41.200.0/24
+# region1.v2.argotunnel.com IPv6
+2606:4700:a0::/48
+# region2.v2.argotunnel.com IPv6
+2606:4700:a8::/48

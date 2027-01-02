@@ -1,0 +1,9 @@
+# Cloudflare Tunnel / Argo Tunnel domains (cloudflared outbound connections).
+# One domain per line; blank lines and # comments are ignored.
+# Covers region1/region2.v2.argotunnel.com, _v2-origintunneld._tcp.argotunnel.com,
+# and SNI hostnames (h2.cftunnel.com, quic.cftunnel.com) on port 7844.
+
+argotunnel.com
+*.argotunnel.com
+cftunnel.com
+*.cftunnel.com
